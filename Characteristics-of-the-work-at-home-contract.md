@@ -1,0 +1,8 @@
+The [Contingent Employment](https://www.fieldengineer.com/blogs/what-is-contingent-employment/) contract is a type of agreement that can have a definite or indefinite duration in which the contracted one carries out his professional activity from his home or a place that the employee chooses for that purpose in an independent way. So the worker does his daily work without having the direct follow-up of the boss but has a greater degree of autonomy. In this type of professional collaboration, the employer offers a document whose purpose is to follow up on the work activity.
+
+Characteristics of the contract
+This document should specify the following points: the name of the worker, the type of work performed, the number of tasks to perform in their workday, raw materials delivered and the rates (in addition to any aspect that may be decisive in this professional relationship of home work contract).
+It is a type of contract whose formalities are formalized in writing. In said contract, the place of work of the hired employee in which he will perform his tasks (may be the home or other specified point) must also be specified. The company delivers to the contracted a document in which the rights and duties of this professional relationship are clearly defined. From this point of view, it should be pointed out that home workers have the same rights as those who provide their services in the work center in the company.
+ 
+The work salary
+What is the salary established in this type of professional contract? From the economic point of view, these employees who have a work contract at home must receive a monthly amount for their professional services that is equivalent to that received by other professionals of the same professional category.
